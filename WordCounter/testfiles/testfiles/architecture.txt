@@ -1,0 +1,14 @@
+Software architecture is the high level structure of a software system
+Architecture defines the components and how they interact
+Clean architecture separates concerns into layers
+Each layer has a specific responsibility
+The domain layer contains business logic and interfaces
+The application layer orchestrates the workflow
+The infrastructure layer provides concrete implementations
+Good architecture makes software easy to test
+Good architecture makes software easy to maintain
+Good architecture makes software easy to extend
+Testing is essential for reliable software
+Unit tests verify individual components work correctly
+Integration tests verify components work together
+Architecture and testing go hand in hand
